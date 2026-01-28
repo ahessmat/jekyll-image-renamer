@@ -25,3 +25,18 @@ A VSCode extension to rename image files referenced in Markdown directly from th
 4. Type the new filename (including extension) and press **Enter**.
 5. The file on disk will be renamed, and the markdown text will be updated automatically.
 
+## Building from Source
+
+If you want to modify the extension or rebuild the package:
+
+1.  **Install Dependencies**:
+    ```bash
+    npm install
+    ```
+2.  **Compile and Package**:
+    Run the following command to generate a new `.vsix` file:
+    ```bash
+    npx @vscode/vsce package
+    ```
+    This will create a `jekyll-image-renamer-x.x.x.vsix` file in the root directory.
+
