@@ -1,0 +1,47 @@
+{
+  "name": "jekyll-image-renamer",
+  "displayName": "Jekyll Image Renamer",
+  "description": "Rename image files referenced in Markdown directly from the editor.",
+  "version": "0.0.1",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/placeholder/jekyll-image-renamer.git"
+  },
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onLanguage:markdown"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "jekyll-image-renamer.renameImage",
+        "title": "Rename Image File"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "command": "jekyll-image-renamer.renameImage",
+          "when": "editorLangId == markdown",
+          "group": "modification"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.90.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
